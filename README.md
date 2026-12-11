@@ -88,3 +88,19 @@ If you edit `x`, `y`, or `health` without updating `hash`, the integrity check w
 ## Credits
 1. *** Dungeon Gathering - Knight Expansion Set v1.0 Free Version *** by SnowHex
 2. Tomas Marin
+
+## License & Academic Integrity
+
+Copyright © 2026 Tomas Marin Ariza. All rights reserved.
+
+This project (including source code and original artwork) is published strictly for educational review, portfolio purposes, and academic reference.
+
+- **Allowed:** Viewing, running locally, and referencing or citing this project with proper attribution.
+- **Not allowed:** Submitting any part of this code or artwork (modified or unmodified) as your own academic work, reusing it in other projects, redistributing it, or using it commercially.
+
+See the [LICENSE](./LICENSE) file for the full terms.
+
+### How to Cite
+If you reference this project in a report or academic work, please credit it as:
+
+> Marin, T. (2026). *dungeon-anticheat: Data integrity checks for Unity save files using SHA-256*. GitHub. https://github.com/TomMarinAriza/dungeon-anticheat
