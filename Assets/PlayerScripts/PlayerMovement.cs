@@ -38,11 +38,11 @@ public class PlayerMovement : MonoBehaviour
         
         if (moveX == 0 && moveY == 0)
         {
-            animator.SetBool("isMoving", false);
+            animator.SetBool("IsMoving", false);
         }
         else
         {
-            animator.SetBool("isMoving", true);
+            animator.SetBool("IsMoving", true);
         }
     }
 }
